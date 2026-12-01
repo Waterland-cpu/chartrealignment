@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error code chart</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+</head>
+<body>
+    <div class="chart-container">
+        <canvas id="myChart"></canvas>
+        <img class="chart-center-image" alt="">
+    </div>
+
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" title="關閉">&times;</span>
+            <div id="infoText"></div>
+        </div>
+    </div>
+
+    <!-- 換儀器時只要改這一行，指向另一份設定檔 -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
